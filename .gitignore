@@ -1,0 +1,9 @@
+# 鍵は絶対にコミットしない
+*.pk8
+*.keystore
+*.jks
+*.x509.pem
+.android-certs/
+# ビルド成果物
+*.zip
+out/

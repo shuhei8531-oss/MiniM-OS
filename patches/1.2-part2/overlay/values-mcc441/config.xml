@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MiniM OS: Japan (MCC 441) also forces the camera shutter sound, like 440. -->
+<resources>
+    <bool name="config_camera_sound_forced">true</bool>
+</resources>

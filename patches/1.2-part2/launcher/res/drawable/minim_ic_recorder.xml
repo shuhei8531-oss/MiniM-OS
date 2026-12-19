@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MiniM OS app icon -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/minim_icon_bg" />
+    <foreground android:drawable="@drawable/minim_ic_recorder_fg" />
+</adaptive-icon>

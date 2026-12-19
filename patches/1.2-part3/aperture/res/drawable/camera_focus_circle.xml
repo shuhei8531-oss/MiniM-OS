@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MiniM: gold corner brackets -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="75dp"
+    android:height="75dp"
+    android:viewportWidth="75"
+    android:viewportHeight="75">
+    <path
+        android:pathData="M1,16 L1,1 L16,1 M59,1 L74,1 L74,16 M74,59 L74,74 L59,74 M16,74 L1,74 L1,59"
+        android:strokeColor="#FFE8C93A"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:fillColor="#00000000" />
+</vector>

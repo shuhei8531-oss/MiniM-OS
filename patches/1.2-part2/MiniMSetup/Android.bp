@@ -1,0 +1,19 @@
+// MiniM OS: one-time installer for the bundled Google apps
+android_app {
+    name: "MiniMSetup",
+    srcs: ["src/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "system_current",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    required: ["privapp-permissions-org.minim.setup"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.minim.setup",
+    src: "privapp-permissions-org.minim.setup.xml",
+    sub_dir: "permissions",
+    filename: "privapp-permissions-org.minim.setup.xml",
+    product_specific: true,
+}
