@@ -1,0 +1,13 @@
+// MiniM OS: preinstalled apps
+android_app_import {
+    name: "MiniMWeather",
+    apk: "apps/MiniMWeather/MiniMWeather.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    // no browser / music player
+    overrides: ["Twelve"], // MINIM_PUBLIC: Jelly を残す
+}

@@ -1,0 +1,31 @@
+// MiniM OS 1.3: MiniM Bar (edge panel), game menu, earbud effect, dark-mode switch animation
+android_app {
+    name: "MiniMBar",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    sdk_version: "system_current",
+    required: [
+        "privapp-permissions-org.minim.bar.xml",
+        "default-permissions-org.minim.bar.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.minim.bar.xml",
+    src: "etc/privapp-permissions-org.minim.bar.xml",
+    filename: "privapp-permissions-org.minim.bar.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-org.minim.bar.xml",
+    src: "etc/default-permissions-org.minim.bar.xml",
+    filename: "default-permissions-org.minim.bar.xml",
+    sub_dir: "default-permissions",
+    product_specific: true,
+}

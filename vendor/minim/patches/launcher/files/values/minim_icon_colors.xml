@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MiniM OS: themed icon colors (light mode = white x brown, semi-transparent) -->
+<resources>
+    <color name="themed_icon_color">#FF6B5A12</color>
+    <color name="themed_icon_background_color">#B3E6E6E8</color>
+    <color name="themed_icon_adaptive_background_color">#B3E6E6E8</color>
+    <color name="themed_badge_icon_color">#FF6B5A12</color>
+    <color name="themed_badge_icon_background_color">#FFE6E6E8</color>
+</resources>

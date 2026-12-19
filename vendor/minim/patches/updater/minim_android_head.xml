@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MiniM OS: Android robot (head + top of body), drawn for the MiniM updater card.
+     The Android robot is reproduced or modified from work created and shared by Google
+     and used according to terms described in the Creative Commons 3.0 Attribution License. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="142dp"
+    android:height="130dp"
+    android:viewportWidth="142"
+    android:viewportHeight="130">
+    <!-- antennas -->
+    <path
+        android:strokeColor="#FF00BF63"
+        android:strokeWidth="11"
+        android:strokeLineCap="butt"
+        android:pathData="M6,3L38,32M136,3L104,32" />
+    <!-- head with eye holes -->
+    <path
+        android:fillColor="#FF00BF63"
+        android:fillType="evenOdd"
+        android:pathData="M0,97L0,89A71,71 0,0 1,142 89L142,97ZM28,66a10,10 0,1 0,20 0a10,10 0,1 0,-20 0ZM94,66a10,10 0,1 0,20 0a10,10 0,1 0,-20 0Z" />
+    <!-- body -->
+    <path
+        android:fillColor="#FF00BF63"
+        android:pathData="M0,110L142,110L142,130L0,130Z" />
+</vector>
